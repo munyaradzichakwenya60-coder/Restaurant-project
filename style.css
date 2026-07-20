@@ -1180,28 +1180,406 @@ footer {
 }
 
 /* RESPONSIVE */
+
+/* Prevent horizontal overflow globally — this is the root cause of mobile shaking */
+html, body {
+    overflow-x: hidden;
+    max-width: 100vw;
+}
+
 @media (max-width: 768px) {
+
+    /* ---- HEADER ---- */
+    .header-top {
+        flex-direction: column;
+        gap: 8px;
+        padding: 8px 16px;
+        text-align: center;
+    }
+
+    .promo {
+        font-size: 12px;
+    }
+
+    .location-info {
+        flex-direction: column;
+        gap: 4px;
+        font-size: 12px;
+    }
+
+    .header-right {
+        gap: 0;
+    }
+
+    .cart-btn {
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+
+    .navbar {
+        padding: 10px 16px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 26px;
+    }
+
+    .nav-menu {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        gap: 8px;
+        justify-content: flex-start;
+        padding-bottom: 4px;
+        scrollbar-width: none;
+    }
+
+    .nav-menu::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-btn {
+        font-size: 12px;
+        white-space: nowrap;
+        padding: 6px 10px;
+        flex-shrink: 0;
+    }
+
+    .nav-btn.active {
+        padding: 8px 14px;
+    }
+
+    .login-btn {
+        padding: 8px 16px;
+        font-size: 12px;
+    }
+
+    /* ---- HERO ---- */
     .hero {
         grid-template-columns: 1fr;
+        padding: 40px 20px;
+        min-height: auto;
+        margin: 10px;
+        border-radius: 10px;
     }
-    
+
+    .hero-left {
+        padding: 0;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .hero-left h3 {
+        font-size: 28px;
+        letter-spacing: -1px;
+    }
+
+    .hero-tagline {
+        font-size: 12px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+        margin-bottom: 20px;
+    }
+
+    .search-container {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    .search-input {
+        font-size: 14px;
+        padding: 10px 14px;
+    }
+
+    .search-btn {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+
+    .hero-right {
+        display: none;
+    }
+
+    /* ---- DEALS ---- */
+    .deals {
+        padding: 40px 16px;
+    }
+
+    .deals-header h2 {
+        font-size: 22px;
+    }
+
+    .filter-buttons {
+        gap: 8px;
+    }
+
+    .filter {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .deals-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    /* ---- CATEGORIES ---- */
+    .categories {
+        padding: 40px 16px;
+    }
+
+    .categories h2 {
+        font-size: 24px;
+        margin-bottom: 24px;
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    .cat-card img {
+        height: 70px;
+    }
+
+    .cat-card p {
+        font-size: 11px;
+        padding: 8px;
+    }
+
+    /* ---- RESTAURANTS ---- */
+    .restaurants {
+        padding: 40px 16px;
+    }
+
+    .restaurants h2 {
+        font-size: 24px;
+        margin-bottom: 24px;
+    }
+
+    .restaurants-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    .rest-card img {
+        height: 60px;
+    }
+
+    .rest-card p {
+        font-size: 11px;
+        padding: 8px;
+    }
+
+    /* ---- APP SECTION ---- */
     .app-section {
-        grid-template-columns: 1fr;
+        flex-direction: column;
+        padding: 40px 16px;
+        gap: 24px;
     }
-    
-    .faq-main {
-        grid-template-columns: 1fr;
+
+    .app-section img {
+        width: 100%;
+        border-radius: 12px;
     }
-    
-    .stats {
-        grid-template-columns: repeat(2, 1fr);
+
+    .app-content {
+        width: 100%;
+        text-align: center;
     }
-    
+
+    .app-content h2 {
+        font-size: 24px;
+    }
+
+    .highlight-badge {
+        font-size: 20px;
+        padding: 10px 20px;
+    }
+
+    .app-content p {
+        font-size: 14px;
+    }
+
+    .app-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .store-btn {
+        width: 100%;
+        max-width: 260px;
+        justify-content: center;
+        padding: 12px 20px;
+    }
+
+    /* ---- PARTNERSHIP ---- */
     .partnership {
         grid-template-columns: 1fr;
+        padding: 40px 16px;
+        gap: 16px;
     }
-    
-    .footer-grid {
+
+    .partner-card {
+        min-height: 200px;
+    }
+
+    .card-overlay h3 {
+        font-size: 22px;
+    }
+
+    .card-overlay {
+        padding: 24px;
+    }
+
+    /* ---- FAQ ---- */
+    .faq {
+        padding: 40px 16px;
+    }
+
+    .faq h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .faq-tabs {
+        gap: 8px;
+        margin-bottom: 24px;
+    }
+
+    .tab {
+        padding: 8px 14px;
+        font-size: 11px;
+    }
+
+    .faq-main {
+        grid-template-columns: 1fr;
+        padding: 24px 16px;
+        gap: 24px;
+    }
+
+    .faq-q {
+        font-size: 13px;
+    }
+
+    .ask-btn {
+        font-size: 13px;
+        padding: 10px 20px;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .step {
+        padding: 20px 16px;
+    }
+
+    .step-icon {
+        font-size: 32px;
+        width: 50px;
+        height: 50px;
+    }
+
+    .faq-center p {
+        font-size: 13px;
+    }
+
+    /* ---- STATS ---- */
+    .stats {
         grid-template-columns: repeat(2, 1fr);
+        margin: 0 16px 40px 16px;
+        padding: 24px 16px;
+        border-radius: 10px;
+    }
+
+    .stat {
+        padding: 16px 10px;
+    }
+
+    .stat h3 {
+        font-size: 28px;
+    }
+
+    .stat p {
+        font-size: 12px;
+    }
+
+    /* ---- FOOTER ---- */
+    .footer-top {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 40px 16px;
+    }
+
+    .footer-brand h4 {
+        font-size: 26px;
+    }
+
+    .app-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .app-links .store-btn {
+        min-width: unset;
+        width: 100%;
+        max-width: 220px;
+    }
+
+    .email-form {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .email-form input {
+        width: 100%;
+    }
+
+    .email-form button {
+        width: 100%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+        padding: 20px 16px;
+    }
+
+    .footer-bottom-center {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .footer-bottom-right a {
+        font-size: 11px;
+    }
+}
+
+/* Extra small phones */
+@media (max-width: 400px) {
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .restaurants-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-left h3 {
+        font-size: 24px;
+    }
+
+    .stat h3 {
+        font-size: 24px;
     }
 }
